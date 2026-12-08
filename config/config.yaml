@@ -1,0 +1,32 @@
+project:
+  name: "ArXiv-CL Research Assistant"
+  version: "0.1.0-lab1"
+
+dataset:
+  source: "http://export.arxiv.org/api/query"
+  category: "cs.CL"
+  date_from: "2025-01-01"
+  date_to: "2025-03-31"
+  max_documents: 3000
+  license: "CC0-1.0"
+
+chunking:
+  chunk_size_tokens: 256
+  chunk_overlap_ratio: 0.15
+  min_doc_length_chars: 100
+
+embeddings:
+  model_name: "BAAI/bge-small-en-v1.5"
+  dimension: 384
+  device: "cpu"
+
+vector_store:
+  provider: "chroma"
+  persist_directory: "data/chroma_db"
+  collection_name: "arxiv_cs_cl_2025"
+
+generation:
+  provider: "google_ai_studio"
+  model_name: "gemini-3.1-flash-lite"
+  api_key_env: "GEMINI_API_KEY"
+  top_k_chunks: 5
