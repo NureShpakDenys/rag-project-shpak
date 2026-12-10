@@ -19,3 +19,4 @@ data/chroma_db/
 Thumbs.db
 
 *.docx
+*.tmp
