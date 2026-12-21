@@ -22,3 +22,5 @@ Thumbs.db
 *.tmp
 
 *.mp4
+*.pyc
+data/raw_arxiv.jsonl
