@@ -55,7 +55,7 @@
     "jsonl_path": "data/chunks.jsonl",
     "jsonl_size_bytes": 5411305,
     "jsonl_size_mb": 5.16,
-    "elapsed_seconds": 50.41
+    "elapsed_seconds": 8.57
   },
   "top_20_words": [
     [

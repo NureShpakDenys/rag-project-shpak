@@ -94,7 +94,6 @@ def fetch_arxiv_documents(
 
     while len(documents) < max_documents:
         current_batch = min(batch_size, max_documents - len(documents))
-        # Збираємо URL напряму, щоб уникнути некоректного кодування '+' та ':' у arXiv API
         url = (
             f"{api_url}?search_query={search_query}"
             f"&start={start}&max_results={current_batch}"
@@ -156,13 +155,10 @@ def fetch_arxiv_documents(
 
 
 def clean_text(raw_text: str) -> str:
-    # 1. Нормалізація кодування в UTF-8 та Unicode NFC
     text = raw_text.encode("utf-8", errors="ignore").decode("utf-8")
     text = unicodedata.normalize("NFC", text)
-    # 2. Декодування HTML-сутностей та видалення HTML-розмітки
     text = html.unescape(text)
     text = BeautifulSoup(text, "html.parser").get_text(separator=" ")
-    # 3. Нормалізація пробілів і переносів рядків
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
