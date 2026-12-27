@@ -1,50 +1,75 @@
-# ArXiv-CL Research Assistant (`rag-project-shpak`)
+# ArXiv-CL Research Assistant
 
-Наскрізний проєкт із дисципліни «Технології розробки гібридних систем штучного інтелекту» (ХНУРЕ, гр. ІПЗм-26-2).
+CLI RAG-система для пошуку й узагальнення наукових публікацій arXiv у категорії `cs.CL` за перший квартал 2025 року, період 01.01.2025 - 31.03.2025.
 
-**Автори (бригада):** Шпак Денис Олександрович (`NureShpakDenys`), Супрун Дарина Андріївна (`NureSuprunDaryna`).
-
-## Опис сценарію використання
-
-**ArXiv-CL Research Assistant** — це RAG-система з інтерфейсом командного рядка для пошуку й узагальнення наукових публікацій у галузі обчислювальної лінгвістики та NLP (категорія arXiv `cs.CL`, I квартал 2025 року).
-
-* **Цільовий користувач:** магістрант, аспірант або інженер-дослідник у сфері NLP/ML.
-* **Принцип роботи:** користувач передає запит англійською мовою через CLI; система виконує гібридний пошук по проіндексованому корпусу з 3 000 анотацій arXiv (4 120 чанків) і формує обґрунтовану відповідь із верифікованими цитатами чанків або детерміновану відмову за браком контексту.
+Автори, бригада ІПЗм-26-2, ХНУРЕ:
+- Шпак Денис Олександрович, GitHub `NureShpakDenys`;
+- Супрун Дарина Андріївна, GitHub `NureSuprunDaryna`.
 
 ## Технологічний стек
 
-* **Мова програмування:** Python 3.11+
-* **Збір і підготовка даних:** `requests`, `beautifulsoup4`, `tiktoken` (`cl100k_base`), `pyyaml`, `matplotlib`
-* **Векторне сховище:** Chroma
-* **Модель ембедингів:** `BAAI/bge-small-en-v1.5`
-* **Модель генерації:** `Gemini 3.1 Flash-Lite` (Google AI Studio API)
-* **Корпус даних:** 3 000 анотацій arXiv `cs.CL` (Q1 2025), 4 120 чанків у `data/chunks.jsonl` (5,16 МБ), ліцензія `CC0 1.0 Universal`
+- мова програмування Python 3.11+;
+- збір і підготовка даних: `requests`, `beautifulsoup4`, `tiktoken` з кодуванням `cl100k_base`, `pyyaml`, `matplotlib`;
+- ембединги: `BAAI/bge-small-en-v1.5` через `sentence-transformers>=3.0.0`, розмірність 384;
+- векторне сховище: Chroma через `chromadb>=0.5.0`, граф HNSW із метрикою `cosine`;
+- лексичний пошук для етапу ЛБ4: `rank-bm25>=0.2.2`;
+- генерація для етапу ЛБ4: `Gemini 3.1 Flash-Lite` через Google AI Studio API та `google-genai>=1.0.0`.
 
-## Структура репозиторію
+## Структура проєкту
 
-* `config/config.yaml` — параметри вибірки, чанкування, ембедингів і генерації.
-* `src/ingestion/pipeline.py` — пайплайн завантаження, очищення, чанкування та збору статистики корпусу (ЛБ2).
-* `data/` — підготовлений корпус `chunks.jsonl`, статистика `stats.json` та вибірка `sample_10.txt`.
-* `reports/lab-2/` — паспорт набору даних `data-card.md`, графіки `figures/` та звіт лабораторної роботи.
+```text
+config/config.yaml                   # централізована конфігурація, версія 0.3.0-lab3
+data/chunks.jsonl                    # 4 120 очищених чанків із 3 000 анотацій cs.CL
+data/chroma_db/                      # локальний векторний індекс Chroma, 48,36 МБ
+data/index_stats.json                # статистика векторного індексу ЛБ3
+src/ingestion/pipeline.py            # конвеєр завантаження, очищення та чанкування ЛБ2
+src/embeddings/build_index.py        # побудова векторного індексу Chroma ЛБ3
+src/embeddings/search.py             # CLI-пошук top-K найближчих чанків ЛБ3
+src/evaluation/validate_eval_set.py  # валідація оцінювального набору ЛБ3
+src/evaluation/eval_retrieval.py     # вимірювання Recall@5, Recall@10, MRR@10 та графіки ЛБ3
+tests/eval-set.jsonl                 # 25 пар запитів і релевантних чанків ЛБ3
+reports/lab-1/                       # артефакти ЛБ1
+reports/lab-2/                       # data-card.md, графіки та звіт ЛБ2
+reports/lab-3/                       # report.md, eval_results.json та графіки ЛБ3
+```
 
-## Встановлення та запуск
+## Встановлення
 
-1. **Клонування репозиторію та встановлення залежностей:**
-   ```bash
-   git clone https://github.com/NureShpakDenys/rag-project-shpak.git
-   cd rag-project-shpak
-   python -m venv .venv
-   pip install -r requirements.txt
-   ```
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
-2. **Налаштування API-ключа Google AI Studio:**
-   ```bash
-   cp .env.example .env
-   ```
-   У файлі `.env` вкажіть: `GEMINI_API_KEY=ваш_ключ`.
+## Запуск етапів
 
-3. **Запуск пайплайна збору та підготовки даних (ЛБ2):**
-   ```bash
-   python src/ingestion/pipeline.py
-   ```
-   Повторний запуск використовує локальний кеш `data/raw_arxiv.jsonl`; для примусового перезавантаження додайте прапорець `--force-download`.
+Збір та підготовка даних ЛБ2:
+
+```powershell
+python src/ingestion/pipeline.py
+```
+
+Побудова векторного індексу Chroma ЛБ3:
+
+```powershell
+python src/embeddings/build_index.py
+```
+
+CLI-пошук top-5 ЛБ3:
+
+```powershell
+python src/embeddings/search.py --query "How can perplexity be used to prune unnecessary steps in Chain-of-Thought reasoning?"
+```
+
+Валідація та оцінювання якості пошуку ЛБ3:
+
+```powershell
+python src/evaluation/validate_eval_set.py
+python src/evaluation/eval_retrieval.py
+```
+
+## Релізи
+
+- `lab-1` - проєктування RAG-системи;
+- `lab-2` - збір, очищення та чанкування даних;
+- `lab-3` - векторні представлення даних та індекс Chroma.
