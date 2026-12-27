@@ -1,6 +1,6 @@
-project:
+﻿project:
   name: "ArXiv-CL Research Assistant"
-  version: "0.2.0-lab2"
+  version: "0.3.0-lab3"
 
 dataset:
   source: "http://export.arxiv.org/api/query"
@@ -19,11 +19,26 @@ embeddings:
   model_name: "BAAI/bge-small-en-v1.5"
   dimension: 384
   device: "cpu"
+  batch_size: 64
+  normalize_embeddings: true
+  query_instruction: "Represent this sentence for searching relevant passages: "
 
 vector_store:
   provider: "chroma"
+  chunks_path: "data/chunks.jsonl"
   persist_directory: "data/chroma_db"
   collection_name: "arxiv_cs_cl_2025"
+  index_stats_path: "data/index_stats.json"
+  space: "cosine"
+  hnsw_m: 16
+  hnsw_construction_ef: 100
+  hnsw_search_ef: 100
+
+evaluation:
+  eval_set_path: "tests/eval-set.jsonl"
+  results_path: "reports/lab-3/eval_results.json"
+  figures_dir: "reports/lab-3/figures"
+  experiments_dir: "data/chroma_experiments"
 
 generation:
   provider: "google_ai_studio"

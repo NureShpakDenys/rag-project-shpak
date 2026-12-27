@@ -1,4 +1,4 @@
-# Environment variables & secrets
+﻿# Environment variables & secrets
 .env
 
 # Python
@@ -8,9 +8,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Local data & vector stores
-data/chroma_db/
-*.sqlite3
+# Local raw cache & temporary experiment indices
+data/raw_arxiv.jsonl
+data/chroma_experiments/
 
 # IDE & OS
 .vscode/
@@ -20,7 +20,5 @@ Thumbs.db
 
 *.docx
 *.tmp
-
 *.mp4
 *.pyc
-data/raw_arxiv.jsonl
