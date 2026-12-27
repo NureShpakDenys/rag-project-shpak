@@ -1,0 +1,58 @@
+{
+  "project_version": "0.3.0-lab3",
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "device": "cpu",
+  "normalize_embeddings": true,
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "vector_store": "chroma",
+  "collection_name": "arxiv_cs_cl_2025",
+  "persist_directory": "data/chroma_db",
+  "hnsw_parameters": {
+    "space": "cosine",
+    "max_neighbors": 16,
+    "ef_construction": 100,
+    "ef_search": 100
+  },
+  "num_vectors": 4120,
+  "embedding_dimension": 384,
+  "model_load_sec": 21.39,
+  "encode_sec": 5033.61,
+  "index_build_sec": 17.5,
+  "total_sec": 5072.6,
+  "encode_throughput_chunks_per_sec": 0.82,
+  "disk_size_bytes": 50710370,
+  "disk_size_mb": 48.36,
+  "github_limit_ok": true,
+  "files": [
+    {
+      "path": "365402d3-c4cb-4e4b-beef-153d7a907dc5/data_level0.bin",
+      "size_bytes": 6704000,
+      "size_mb": 6.3934
+    },
+    {
+      "path": "365402d3-c4cb-4e4b-beef-153d7a907dc5/header.bin",
+      "size_bytes": 100,
+      "size_mb": 0.0001
+    },
+    {
+      "path": "365402d3-c4cb-4e4b-beef-153d7a907dc5/index_metadata.pickle",
+      "size_bytes": 264150,
+      "size_mb": 0.2519
+    },
+    {
+      "path": "365402d3-c4cb-4e4b-beef-153d7a907dc5/length.bin",
+      "size_bytes": 16000,
+      "size_mb": 0.0153
+    },
+    {
+      "path": "365402d3-c4cb-4e4b-beef-153d7a907dc5/link_lists.bin",
+      "size_bytes": 34088,
+      "size_mb": 0.0325
+    },
+    {
+      "path": "chroma.sqlite3",
+      "size_bytes": 43692032,
+      "size_mb": 41.668
+    }
+  ]
+}
