@@ -1,0 +1,2314 @@
+{
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "num_vectors": 4120,
+  "num_queries": 25,
+  "best_config": {
+    "name": "cosine_no_prefix",
+    "label": "cosine, no prefix",
+    "params": {
+      "space": "cosine",
+      "max_neighbors": 16,
+      "ef_construction": 100,
+      "ef_search": 100,
+      "use_query_prefix": false
+    },
+    "metrics": {
+      "recall_at_1": 0.72,
+      "recall_at_5": 0.96,
+      "recall_at_10": 0.96,
+      "mrr_at_10": 0.8213,
+      "hits_at_1": 18,
+      "hits_at_5": 24,
+      "hits_at_10": 24,
+      "total_queries": 25,
+      "avg_latency_ms": 3.4,
+      "p95_latency_ms": 3.44
+    },
+    "by_query_type": {
+      "conceptual_paraphrase": {
+        "count": 9,
+        "recall_at_1": 0.6667,
+        "recall_at_5": 0.8889,
+        "recall_at_10": 0.8889,
+        "mrr_at_10": 0.7444
+      },
+      "method_benchmark": {
+        "count": 8,
+        "recall_at_1": 0.75,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.875
+      },
+      "terminological": {
+        "count": 8,
+        "recall_at_1": 0.75,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.8542
+      }
+    }
+  },
+  "experiments": [
+    {
+      "name": "cosine_no_prefix",
+      "label": "cosine, no prefix",
+      "params": {
+        "space": "cosine",
+        "max_neighbors": 16,
+        "ef_construction": 100,
+        "ef_search": 100,
+        "use_query_prefix": false
+      },
+      "metrics": {
+        "recall_at_1": 0.72,
+        "recall_at_5": 0.96,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.8213,
+        "hits_at_1": 18,
+        "hits_at_5": 24,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 3.4,
+        "p95_latency_ms": 3.44
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.6667,
+          "recall_at_5": 0.8889,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7444
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.875
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.8542
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2501.11914v1::chunk_001"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 5,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.2,
+          "top1_predicted": "2502.12257v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.12257v2::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2501.05414v3::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 3,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.3333,
+          "top1_predicted": "2502.12734v2::chunk_000"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2501.11067v1::chunk_000"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "cosine_m8_ef20",
+      "label": "cosine, M=8, ef=20",
+      "params": {
+        "space": "cosine",
+        "max_neighbors": 8,
+        "ef_construction": 50,
+        "ef_search": 20,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.92,
+        "mrr_at_10": 0.9,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 23,
+        "total_queries": 25,
+        "avg_latency_ms": 2.35,
+        "p95_latency_ms": 2.33
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.7778,
+          "mrr_at_10": 0.7778
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "cosine_m16_ef50",
+      "label": "cosine, M=16, ef=50",
+      "params": {
+        "space": "cosine",
+        "max_neighbors": 16,
+        "ef_construction": 100,
+        "ef_search": 50,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.9067,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 2.85,
+        "p95_latency_ms": 2.96
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7963
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 6,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.1667,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "cosine_m16_ef100",
+      "label": "cosine, M=16, ef=100*",
+      "params": {
+        "space": "cosine",
+        "max_neighbors": 16,
+        "ef_construction": 100,
+        "ef_search": 100,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.9067,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 2.82,
+        "p95_latency_ms": 3.16
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7963
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 6,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.1667,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "cosine_m32_ef200",
+      "label": "cosine, M=32, ef=200",
+      "params": {
+        "space": "cosine",
+        "max_neighbors": 32,
+        "ef_construction": 200,
+        "ef_search": 200,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.9067,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 4.23,
+        "p95_latency_ms": 4.51
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7963
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 6,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.1667,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "l2_m16_ef100",
+      "label": "l2, M=16, ef=100",
+      "params": {
+        "space": "l2",
+        "max_neighbors": 16,
+        "ef_construction": 100,
+        "ef_search": 100,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.9067,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 3.49,
+        "p95_latency_ms": 3.54
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7963
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 6,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.1667,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    },
+    {
+      "name": "ip_m16_ef100",
+      "label": "ip, M=16, ef=100",
+      "params": {
+        "space": "ip",
+        "max_neighbors": 16,
+        "ef_construction": 100,
+        "ef_search": 100,
+        "use_query_prefix": true
+      },
+      "metrics": {
+        "recall_at_1": 0.88,
+        "recall_at_5": 0.92,
+        "recall_at_10": 0.96,
+        "mrr_at_10": 0.9067,
+        "hits_at_1": 22,
+        "hits_at_5": 23,
+        "hits_at_10": 24,
+        "total_queries": 25,
+        "avg_latency_ms": 2.87,
+        "p95_latency_ms": 2.85
+      },
+      "by_query_type": {
+        "conceptual_paraphrase": {
+          "count": 9,
+          "recall_at_1": 0.7778,
+          "recall_at_5": 0.7778,
+          "recall_at_10": 0.8889,
+          "mrr_at_10": 0.7963
+        },
+        "method_benchmark": {
+          "count": 8,
+          "recall_at_1": 0.875,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.9375
+        },
+        "terminological": {
+          "count": 8,
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "eval_001",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11918v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11918v1::chunk_000"
+        },
+        {
+          "query_id": "eval_002",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.13502v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13502v2::chunk_000"
+        },
+        {
+          "query_id": "eval_003",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04485v1::chunk_000",
+          "rank": 6,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.1667,
+          "top1_predicted": "2502.05497v2::chunk_000"
+        },
+        {
+          "query_id": "eval_004",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.15826v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15826v1::chunk_000"
+        },
+        {
+          "query_id": "eval_005",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14502v3::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14502v3::chunk_000"
+        },
+        {
+          "query_id": "eval_006",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.05937v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.05937v1::chunk_000"
+        },
+        {
+          "query_id": "eval_007",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.13946v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.13946v2::chunk_000"
+        },
+        {
+          "query_id": "eval_008",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.04349v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.04349v1::chunk_000"
+        },
+        {
+          "query_id": "eval_009",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.11856v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.11856v2::chunk_000"
+        },
+        {
+          "query_id": "eval_010",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.03572v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.03572v2::chunk_000"
+        },
+        {
+          "query_id": "eval_011",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13260v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13260v1::chunk_000"
+        },
+        {
+          "query_id": "eval_012",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14906v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14906v1::chunk_000"
+        },
+        {
+          "query_id": "eval_013",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2501.15430v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.15430v1::chunk_000"
+        },
+        {
+          "query_id": "eval_014",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.07746v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.07746v1::chunk_000"
+        },
+        {
+          "query_id": "eval_015",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.14132v2::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.14132v2::chunk_000"
+        },
+        {
+          "query_id": "eval_016",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.07138v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.07138v1::chunk_000"
+        },
+        {
+          "query_id": "eval_017",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.06316v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.06316v1::chunk_000"
+        },
+        {
+          "query_id": "eval_018",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.13564v1::chunk_000",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.13564v1::chunk_000"
+        },
+        {
+          "query_id": "eval_019",
+          "query_type": "conceptual_paraphrase",
+          "relevant_chunk_id": "2502.05167v3::chunk_001",
+          "rank": null,
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "reciprocal_rank": 0.0,
+          "top1_predicted": "2502.01481v4::chunk_000"
+        },
+        {
+          "query_id": "eval_020",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2502.04346v1::chunk_001",
+          "rank": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 0.5,
+          "top1_predicted": "2502.04346v1::chunk_000"
+        },
+        {
+          "query_id": "eval_021",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.03460v3::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.03460v3::chunk_001"
+        },
+        {
+          "query_id": "eval_022",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2502.12734v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2502.12734v2::chunk_001"
+        },
+        {
+          "query_id": "eval_023",
+          "query_type": "terminological",
+          "relevant_chunk_id": "2501.11067v1::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11067v1::chunk_001"
+        },
+        {
+          "query_id": "eval_024",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.11733v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.11733v2::chunk_001"
+        },
+        {
+          "query_id": "eval_025",
+          "query_type": "method_benchmark",
+          "relevant_chunk_id": "2501.01257v2::chunk_001",
+          "rank": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "reciprocal_rank": 1.0,
+          "top1_predicted": "2501.01257v2::chunk_001"
+        }
+      ]
+    }
+  ]
+}
