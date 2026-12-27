@@ -1,4 +1,4 @@
-"""Evaluate Recall@5, Recall@10, MRR@10 and tune Chroma HNSW parameters (Lab 3)."""
+"""Evaluate Recall@5, Recall@10, MRR@10 and tune Chroma HNSW parameters."""
 
 from collections import defaultdict
 import gc
@@ -356,10 +356,8 @@ def main() -> int:
         del client
         gc.collect()
 
-    # Clean up temporary experiment indices
     shutil.rmtree(exp_dir, ignore_errors=True)
 
-    # Best configuration: prioritize Recall@5, Recall@10, MRR@10, then lower latency
     best = max(
         experiments,
         key=lambda e: (

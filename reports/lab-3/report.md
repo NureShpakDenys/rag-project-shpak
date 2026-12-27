@@ -59,3 +59,5 @@
 - `reports/lab-3/figures/retrieval_experiments_recall.png` показує порівняння конфігурацій HNSW;
 - `reports/lab-3/figures/recall_by_query_type.png` відображає якість пошуку за типами запитів;
 - `data/index_stats.json` зберігає технічні параметри та статистику векторного індексу.
+
+Відеозапис асинхронного захисту: https://youtu.be/49r0h6jS8Ns.

@@ -152,7 +152,6 @@ def build_vector_index(config_path: Path) -> dict:
     index_sec = time.perf_counter() - index_start
     total_sec = time.perf_counter() - total_start
 
-    # Release client reference before measuring final disk footprint
     del collection
     del client
     gc.collect()
