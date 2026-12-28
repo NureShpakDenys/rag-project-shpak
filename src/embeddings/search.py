@@ -89,6 +89,7 @@ class DenseSearcher:
                     "published": meta.get("published", ""),
                     "similarity": round(sim, 4),
                     "distance": round(float(dist), 4),
+                    "text": doc,
                     "snippet": doc[:220].replace("\n", " ").strip()
                     + ("..." if len(doc) > 220 else ""),
                 }
