@@ -1,6 +1,6 @@
 ﻿project:
   name: "ArXiv-CL Research Assistant"
-  version: "0.3.0-lab3"
+  version: "0.4.0-lab4"
 
 dataset:
   source: "http://export.arxiv.org/api/query"
