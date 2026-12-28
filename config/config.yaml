@@ -40,6 +40,22 @@ evaluation:
   figures_dir: "reports/lab-3/figures"
   experiments_dir: "data/chroma_experiments"
 
+retrieval:
+  default_top_k: 5
+  candidate_top_k: 10
+
+  dense:
+    use_prefix: true
+
+  bm25:
+    k1: 1.5
+    b: 0.75
+    lowercase: true
+
+  hybrid:
+    method: "rrf"
+    rrf_k: 60
+
 generation:
   provider: "google_ai_studio"
   model_name: "gemini-3.1-flash-lite"
