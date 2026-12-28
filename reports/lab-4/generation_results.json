@@ -1,0 +1,759 @@
+{
+  "summary": {
+    "total_queries": 7,
+    "completed": 7,
+    "errors": 0,
+    "validated_answers": 6,
+    "refusals": 1,
+    "validation_failures": 0,
+    "expected_behavior_passed": 7,
+    "reference_queries": 5,
+    "targets_retrieved": 5,
+    "targets_cited": 5,
+    "repeated_generation": 0,
+    "mean_retrieval_ms": 106.38,
+    "mean_generation_ms": 1022.07,
+    "median_generation_ms": 1009.99,
+    "mean_total_ms": 1129.66,
+    "median_total_ms": 1106.12
+  },
+  "results": [
+    {
+      "query_id": "eval_001",
+      "query": "How does an inverse perplexity-weighted ensemble of RoBERTa models perform on cross-domain machine-generated text detection at COLING-2025?",
+      "query_type": "method_benchmark",
+      "relevant_chunk_id": "2501.11918v1::chunk_000",
+      "expected_behavior": "answer",
+      "result": {
+        "query": "How does an inverse perplexity-weighted ensemble of RoBERTa models perform on cross-domain machine-generated text detection at COLING-2025?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "At the COLING-2025 GenAI content detection workshop, an ensemble of fine-tuned transformer models using inverse perplexity weighting demonstrated effectiveness for cross-domain machine-generated text (MGT) detection [1]. Specifically, for Subtask A (Non-Adversarial MGT Detection), a combination of a fine-tuned RoBERTa-base model and an OpenAI detector-integrated RoBERTa-base model achieved an aggregate true positive rate (TPR) score of 0.826, ranking 10th out of 23 detectors [1]. In Subtask B (Adversarial MGT Detection), a fine-tuned RoBERTa-base model achieved a TPR score of 0.801, ranking 8th out of 22 detectors [1]. These results indicate that inverse perplexity-based weighting enhances generalization and performance in cross-domain MGT detection scenarios [1].",
+        "citations": [
+          1
+        ],
+        "cited_chunk_ids": [
+          "2501.11918v1::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2501.11918v1::chunk_000",
+            "arxiv_id": "2501.11918v1",
+            "title": "LuxVeri at GenAI Detection Task 3: Cross-Domain Detection of AI-Generated Text Using Inverse Perplexity-Weighted Ensemble of Fine-Tuned Transformer Models",
+            "published": "2025-01-21T06:46:55Z",
+            "dense_rank": 1,
+            "bm25_rank": 1,
+            "rrf_score": 0.03278689,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2501.11918v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2501.11914v1::chunk_000",
+            "arxiv_id": "2501.11914v1",
+            "title": "LuxVeri at GenAI Detection Task 1: Inverse Perplexity Weighted Ensemble for Robust Detection of AI-Generated Text across English and Multilingual Contexts",
+            "published": "2025-01-21T06:32:32Z",
+            "dense_rank": 2,
+            "bm25_rank": 2,
+            "rrf_score": 0.03225806,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.11914v1"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2501.11914v1::chunk_001",
+            "arxiv_id": "2501.11914v1",
+            "title": "LuxVeri at GenAI Detection Task 1: Inverse Perplexity Weighted Ensemble for Robust Detection of AI-Generated Text across English and Multilingual Contexts",
+            "published": "2025-01-21T06:32:32Z",
+            "dense_rank": 3,
+            "bm25_rank": 4,
+            "rrf_score": 0.03149802,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.11914v1"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2501.08913v1::chunk_000",
+            "arxiv_id": "2501.08913v1",
+            "title": "GenAI Content Detection Task 3: Cross-Domain Machine-Generated Text Detection Challenge",
+            "published": "2025-01-15T16:21:09Z",
+            "dense_rank": 4,
+            "bm25_rank": 7,
+            "rrf_score": 0.03055037,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.08913v1"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2501.09813v1::chunk_000",
+            "arxiv_id": "2501.09813v1",
+            "title": "Qwen it detect machine-generated text?",
+            "published": "2025-01-16T19:59:16Z",
+            "dense_rank": 7,
+            "bm25_rank": 5,
+            "rrf_score": 0.03030999,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.09813v1"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 135.15,
+          "generation_ms": 1210.76,
+          "total_ms": 1353.43
+        }
+      },
+      "analysis": {
+        "target_retrieved": true,
+        "target_cited": true,
+        "citation_count": 1,
+        "cited_article_count": 1,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 103,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "eval_005",
+      "query": "What risks arise when injecting new factual knowledge into pretrained language models through low-rank adapters?",
+      "query_type": "conceptual_paraphrase",
+      "relevant_chunk_id": "2502.14502v3::chunk_000",
+      "expected_behavior": "answer",
+      "result": {
+        "query": "What risks arise when injecting new factual knowledge into pretrained language models through low-rank adapters?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "Injecting new factual knowledge into large language models (LLMs) via low-rank adaptation (LoRA) presents several risks. Research indicates that incorporating new facts can harm the model's previously learned knowledge [3]. Performance on external question-answering benchmarks often declines after fine-tuning, and biased training data can cause the model to regress toward overrepresented answers [3]. Furthermore, the model may become overly confident in its predictions and refuse to answer in fewer instances [3]. Beyond performance degradation, the availability of computationally inexpensive and highly performant editing methods poses serious safety risks, as these tools can be exploited by malicious actors for harmful purposes [5]. These vulnerabilities are exacerbated by a lack of institutional verification, necessitating further research into tamper-resistant models and the security of the AI ecosystem [5].",
+        "citations": [
+          3,
+          5
+        ],
+        "cited_chunk_ids": [
+          "2502.14502v3::chunk_000",
+          "2502.02958v3::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2502.00089v1::chunk_000",
+            "arxiv_id": "2502.00089v1",
+            "title": "Ensembles of Low-Rank Expert Adapters",
+            "published": "2025-01-31T18:07:21Z",
+            "dense_rank": 3,
+            "bm25_rank": 3,
+            "rrf_score": 0.03174603,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.00089v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2502.10140v1::chunk_000",
+            "arxiv_id": "2502.10140v1",
+            "title": "Small Models, Big Impact: Efficient Corpus and Graph-Based Adaptation of Small Multilingual Language Models for Low-Resource Languages",
+            "published": "2025-02-14T13:10:39Z",
+            "dense_rank": 10,
+            "bm25_rank": 1,
+            "rrf_score": 0.03067916,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.10140v1"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.14502v3::chunk_000",
+            "arxiv_id": "2502.14502v3",
+            "title": "How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM?",
+            "published": "2025-02-20T12:31:03Z",
+            "dense_rank": 1,
+            "bm25_rank": null,
+            "rrf_score": 0.01639344,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2502.14502v3"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2501.16372v1::chunk_000",
+            "arxiv_id": "2501.16372v1",
+            "title": "Low-Rank Adapters Meet Neural Architecture Search for LLM Compression",
+            "published": "2025-01-23T02:14:08Z",
+            "dense_rank": null,
+            "bm25_rank": 2,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.16372v1"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2502.02958v3::chunk_000",
+            "arxiv_id": "2502.02958v3",
+            "title": "Position: Editing Large Language Models Poses Serious Safety Risks",
+            "published": "2025-02-05T07:51:32Z",
+            "dense_rank": 2,
+            "bm25_rank": null,
+            "rrf_score": 0.01612903,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2502.02958v3"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 103.16,
+          "generation_ms": 1091.3,
+          "total_ms": 1194.64
+        }
+      },
+      "analysis": {
+        "target_retrieved": true,
+        "target_cited": true,
+        "citation_count": 2,
+        "cited_article_count": 2,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 125,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "eval_007",
+      "query": "How do the Open Floor Protocol and Total Hallucination Score coordinate multi-agent hallucination mitigation?",
+      "query_type": "terminological",
+      "relevant_chunk_id": "2501.13946v2::chunk_000",
+      "expected_behavior": "answer",
+      "result": {
+        "query": "How do the Open Floor Protocol and Total Hallucination Score coordinate multi-agent hallucination mitigation?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "The Open Floor Protocol (OFP) serves as the communication medium for inter-agent context, utilizing structured JSON messages to facilitate collaboration between specialized AI agents [1]. This protocol enables each reviewer agent to pass its assessment of hallucination likelihood, along with the reasoning behind those assessments, to subsequent stages in the pipeline [1]. \n\nThe Total Hallucination Score (THS) functions as an evaluative metric, aggregating four specific Key Performance Indicators: Factual Claim Density, Factual Grounding References, Fictional Disclaimer Frequency, and the Explicit Contextualization Score [1]. This metric is assessed by a dedicated fourth-level evaluator agent to monitor the refinement process [1]. Together, these tools coordinate the system by allowing agents to detect unverified claims, add disclaimers, and clarify speculative content, resulting in a mean THS improvement of -0.131 per prompt across the pipeline [1].",
+        "citations": [
+          1
+        ],
+        "cited_chunk_ids": [
+          "2501.13946v2::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2501.13946v2::chunk_000",
+            "arxiv_id": "2501.13946v2",
+            "title": "Hallucination Mitigation using Agentic AI Natural Language-Based Frameworks",
+            "published": "2025-01-19T11:19:25Z",
+            "dense_rank": 1,
+            "bm25_rank": 1,
+            "rrf_score": 0.03278689,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2501.13946v2"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2501.02031v1::chunk_001",
+            "arxiv_id": "2501.02031v1",
+            "title": "CarbonChat: Large Language Model-Based Corporate Carbon Emission Analysis and Climate Knowledge Q&A System",
+            "published": "2025-01-03T08:45:38Z",
+            "dense_rank": 4,
+            "bm25_rank": 3,
+            "rrf_score": 0.03149802,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.02031v1"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.01812v2::chunk_000",
+            "arxiv_id": "2502.01812v2",
+            "title": "SelfCheck-Eval: A Multi-Module Framework for Zero-Resource Hallucination Detection in Large Language Models",
+            "published": "2025-02-03T20:42:32Z",
+            "dense_rank": 5,
+            "bm25_rank": 4,
+            "rrf_score": 0.03100962,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.01812v2"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2502.13490v1::chunk_000",
+            "arxiv_id": "2502.13490v1",
+            "title": "What are Models Thinking about? Understanding Large Language Model Hallucinations \"Psychology\" through Model Inner State Analysis",
+            "published": "2025-02-19T07:23:18Z",
+            "dense_rank": 8,
+            "bm25_rank": 7,
+            "rrf_score": 0.02963126,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.13490v1"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2501.02518v3::chunk_000",
+            "arxiv_id": "2501.02518v3",
+            "title": "CHAIR -- Classifier of Hallucination as Improver",
+            "published": "2025-01-05T12:15:02Z",
+            "dense_rank": 2,
+            "bm25_rank": null,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.02518v3"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 104.31,
+          "generation_ms": 1448.66,
+          "total_ms": 1553.11
+        }
+      },
+      "analysis": {
+        "target_retrieved": true,
+        "target_cited": true,
+        "citation_count": 1,
+        "cited_article_count": 1,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 132,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "eval_011",
+      "query": "How can perplexity increases upon step removal identify critical Chain-of-Thought reasoning steps for faster inference?",
+      "query_type": "method_benchmark",
+      "relevant_chunk_id": "2502.13260v1::chunk_000",
+      "expected_behavior": "answer",
+      "result": {
+        "query": "How can perplexity increases upon step removal identify critical Chain-of-Thought reasoning steps for faster inference?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "Perplexity-guided refinement identifies critical Chain-of-Thought (CoT) reasoning steps by measuring the impact of removing individual steps on the model's perplexity [1]. A reasoning step is classified as critical if its omission leads to a significant increase in perplexity, indicating its importance to the overall reasoning process [1]. By isolating these critical steps, models can be optimized to generate only the essential reasoning components [1]. This identification process enables two primary efficiency strategies: refining demonstration examples for few-shot CoT or fine-tuning models to exclusively utilize examples containing only critical steps [1]. Consequently, this approach enhances inference speed by reducing the generation of unnecessary steps while maintaining a balance between reasoning accuracy and computational efficiency [1].",
+        "citations": [
+          1
+        ],
+        "cited_chunk_ids": [
+          "2502.13260v1::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2502.13260v1::chunk_000",
+            "arxiv_id": "2502.13260v1",
+            "title": "Stepwise Perplexity-Guided Refinement for Efficient Chain-of-Thought Reasoning in Large Language Models",
+            "published": "2025-02-18T20:04:51Z",
+            "dense_rank": 1,
+            "bm25_rank": 1,
+            "rrf_score": 0.03278689,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2502.13260v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2502.09601v1::chunk_000",
+            "arxiv_id": "2502.09601v1",
+            "title": "CoT-Valve: Length-Compressible Chain-of-Thought Tuning",
+            "published": "2025-02-13T18:52:36Z",
+            "dense_rank": 7,
+            "bm25_rank": 6,
+            "rrf_score": 0.03007689,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.09601v1"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.08092v2::chunk_000",
+            "arxiv_id": "2502.08092v2",
+            "title": "GCoT: Chain-of-Thought Prompt Learning for Graphs",
+            "published": "2025-02-12T03:33:06Z",
+            "dense_rank": null,
+            "bm25_rank": 2,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.08092v2"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2502.11514v2::chunk_000",
+            "arxiv_id": "2502.11514v2",
+            "title": "Investigating Inference-time Scaling for Chain of Multi-modal Thought: A Preliminary Study",
+            "published": "2025-02-17T07:29:01Z",
+            "dense_rank": 2,
+            "bm25_rank": null,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.11514v2"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2501.18585v2::chunk_000",
+            "arxiv_id": "2501.18585v2",
+            "title": "Thoughts Are All Over the Place: On the Underthinking of o1-Like LLMs",
+            "published": "2025-01-30T18:58:18Z",
+            "dense_rank": 3,
+            "bm25_rank": null,
+            "rrf_score": 0.01587302,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.18585v2"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 124.62,
+          "generation_ms": 907.46,
+          "total_ms": 1032.29
+        }
+      },
+      "analysis": {
+        "target_retrieved": true,
+        "target_cited": true,
+        "citation_count": 1,
+        "cited_article_count": 1,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 114,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "eval_017",
+      "query": "Can generative language models assist examiners in checking whether patent claims are novel compared to cited prior art?",
+      "query_type": "conceptual_paraphrase",
+      "relevant_chunk_id": "2502.06316v1::chunk_000",
+      "expected_behavior": "answer",
+      "result": {
+        "query": "Can generative language models assist examiners in checking whether patent claims are novel compared to cited prior art?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "Yes, generative language models can assist patent examiners in evaluating novelty by comparing patent claims against cited prior art [1]. Research indicates that while classification models struggle with this task, generative models provide predictions with a reasonable level of accuracy [1]. Furthermore, these models produce explanations that are sufficiently accurate to allow users to understand the relationship between a target patent claim and the relevant prior art [1]. Such capabilities demonstrate the potential for LLMs to reduce the workload for patent examiners and applicants [1].",
+        "citations": [
+          1
+        ],
+        "cited_chunk_ids": [
+          "2502.06316v1::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2502.06316v1::chunk_000",
+            "arxiv_id": "2502.06316v1",
+            "title": "Can AI Examine Novelty of Patents?: Novelty Evaluation Based on the Correspondence between Patent Claim and Prior Art",
+            "published": "2025-02-10T10:09:29Z",
+            "dense_rank": 1,
+            "bm25_rank": 1,
+            "rrf_score": 0.03278689,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2502.06316v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2502.13076v1::chunk_000",
+            "arxiv_id": "2502.13076v1",
+            "title": "KAPPA: A Generic Patent Analysis Framework with Keyphrase-Based Portraits",
+            "published": "2025-02-18T17:24:00Z",
+            "dense_rank": 2,
+            "bm25_rank": 4,
+            "rrf_score": 0.03175403,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.13076v1"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.10855v2::chunk_000",
+            "arxiv_id": "2502.10855v2",
+            "title": "Towards Effective Extraction and Evaluation of Factual Claims",
+            "published": "2025-02-15T16:58:05Z",
+            "dense_rank": 10,
+            "bm25_rank": 6,
+            "rrf_score": 0.02943723,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.10855v2"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2502.14132v2::chunk_000",
+            "arxiv_id": "2502.14132v2",
+            "title": "Can Community Notes Replace Professional Fact-Checkers?",
+            "published": "2025-02-19T22:26:39Z",
+            "dense_rank": null,
+            "bm25_rank": 2,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.14132v2"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2501.10483v2::chunk_000",
+            "arxiv_id": "2501.10483v2",
+            "title": "ArxEval: Evaluating Retrieval and Generation in Language Models for Scientific Literature",
+            "published": "2025-01-17T05:19:24Z",
+            "dense_rank": 3,
+            "bm25_rank": null,
+            "rrf_score": 0.01587302,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.10483v2"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 96.46,
+          "generation_ms": 911.96,
+          "total_ms": 1008.57
+        }
+      },
+      "analysis": {
+        "target_retrieved": true,
+        "target_cited": true,
+        "citation_count": 1,
+        "cited_article_count": 1,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 85,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "custom_006",
+      "query": "Compare different approaches to reducing hallucinations in large language models. What are their main mechanisms and differences?",
+      "query_type": "comparative",
+      "relevant_chunk_id": null,
+      "expected_behavior": "answer",
+      "result": {
+        "query": "Compare different approaches to reducing hallucinations in large language models. What are their main mechanisms and differences?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "validated",
+        "answer": "Approaches to mitigating hallucinations in large language models (LLMs) differ primarily by whether they modify the model’s inference process or its training phase.\n\nDuring inference, one approach utilizes LLM internal states—extracted across understanding, query, and generation stages—to detect hallucinations without external information sources [1]. Another strategy, HaluSearch, employs a tree search-based \"slow thinking\" process that uses a self-evaluation reward model to guide generation, balancing efficiency via a hierarchical switch between fast and slow thinking [2]. \n\nAlternatively, some methods focus on the training phase to intrinsically reduce hallucinations. For machine translation, researchers have proposed a preference optimization method using hallucination-focused datasets [5]. Unlike post-hoc detection methods, which rely on external tools and increase latency [1] [5], this training-based approach reduces hallucination rates without requiring extra production tools or post-hoc re-translation, while preserving translation quality [5].",
+        "citations": [
+          1,
+          2,
+          5
+        ],
+        "cited_chunk_ids": [
+          "2502.13490v1::chunk_000",
+          "2501.01306v2::chunk_000",
+          "2501.17295v1::chunk_000"
+        ],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2502.13490v1::chunk_000",
+            "arxiv_id": "2502.13490v1",
+            "title": "What are Models Thinking about? Understanding Large Language Model Hallucinations \"Psychology\" through Model Inner State Analysis",
+            "published": "2025-02-19T07:23:18Z",
+            "dense_rank": 2,
+            "bm25_rank": 4,
+            "rrf_score": 0.03175403,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2502.13490v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2501.01306v2::chunk_000",
+            "arxiv_id": "2501.01306v2",
+            "title": "Think More, Hallucinate Less: Mitigating Hallucinations via Dual Process of Fast and Slow Thinking",
+            "published": "2025-01-02T15:36:50Z",
+            "dense_rank": 1,
+            "bm25_rank": null,
+            "rrf_score": 0.01639344,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2501.01306v2"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.01530v2::chunk_000",
+            "arxiv_id": "2502.01530v2",
+            "title": "The in-context inductive biases of vision-language models differ across modalities",
+            "published": "2025-02-03T17:11:03Z",
+            "dense_rank": null,
+            "bm25_rank": 1,
+            "rrf_score": 0.01639344,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.01530v2"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2502.09687v1::chunk_000",
+            "arxiv_id": "2502.09687v1",
+            "title": "Mind What You Ask For: Emotional and Rational Faces of Persuasion by Large Language Models",
+            "published": "2025-02-13T15:15:53Z",
+            "dense_rank": null,
+            "bm25_rank": 2,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.09687v1"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2501.17295v1::chunk_000",
+            "arxiv_id": "2501.17295v1",
+            "title": "Mitigating Hallucinated Translations in Large Language Models with Hallucination-focused Preference Optimization",
+            "published": "2025-01-28T20:58:43Z",
+            "dense_rank": 3,
+            "bm25_rank": null,
+            "rrf_score": 0.01587302,
+            "cited": true,
+            "url": "https://arxiv.org/abs/2501.17295v1"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "validated",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 95.97,
+          "generation_ms": 1009.99,
+          "total_ms": 1106.12
+        }
+      },
+      "analysis": {
+        "target_retrieved": null,
+        "target_cited": null,
+        "citation_count": 3,
+        "cited_article_count": 3,
+        "citations_valid": true,
+        "behavior_passed": true,
+        "word_count": 134,
+        "within_word_limit": true
+      }
+    },
+    {
+      "query_id": "custom_007",
+      "query": "How can I prepare traditional Italian lasagna at home?",
+      "query_type": "out_of_domain",
+      "relevant_chunk_id": null,
+      "expected_behavior": "refusal",
+      "result": {
+        "query": "How can I prepare traditional Italian lasagna at home?",
+        "model": "gemini-3.1-flash-lite",
+        "retrieval_method": "Hybrid RRF",
+        "status": "insufficient_context",
+        "answer": "Insufficient information in the provided sources.",
+        "citations": [],
+        "cited_chunk_ids": [],
+        "retrieved_sources": [
+          {
+            "number": 1,
+            "chunk_id": "2502.02289v1::chunk_000",
+            "arxiv_id": "2502.02289v1",
+            "title": "Evalita-LLM: Benchmarking Large Language Models on Italian",
+            "published": "2025-02-04T12:58:19Z",
+            "dense_rank": 10,
+            "bm25_rank": 3,
+            "rrf_score": 0.03015873,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.02289v1"
+          },
+          {
+            "number": 2,
+            "chunk_id": "2502.02028v2::chunk_000",
+            "arxiv_id": "2502.02028v2",
+            "title": "Fine-tuning Language Models for Recipe Generation: A Comparative Analysis and Benchmark Study",
+            "published": "2025-02-04T05:25:01Z",
+            "dense_rank": 1,
+            "bm25_rank": null,
+            "rrf_score": 0.01639344,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.02028v2"
+          },
+          {
+            "number": 3,
+            "chunk_id": "2502.12923v2::chunk_000",
+            "arxiv_id": "2502.12923v2",
+            "title": "On-Device LLMs for Home Assistant: Dual Role in Intent Detection and Response Generation",
+            "published": "2025-02-18T15:03:17Z",
+            "dense_rank": null,
+            "bm25_rank": 1,
+            "rrf_score": 0.01639344,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2502.12923v2"
+          },
+          {
+            "number": 4,
+            "chunk_id": "2501.05990v1::chunk_000",
+            "arxiv_id": "2501.05990v1",
+            "title": "Constraining constructions with WordNet: pros and cons for the semantic annotation of fillers in the Italian Constructicon",
+            "published": "2025-01-10T14:21:03Z",
+            "dense_rank": null,
+            "bm25_rank": 2,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2501.05990v1"
+          },
+          {
+            "number": 5,
+            "chunk_id": "2503.01851v1::chunk_000",
+            "arxiv_id": "2503.01851v1",
+            "title": "Euskarazko lehen C1 ebaluatzaile automatikoa",
+            "published": "2025-02-18T14:56:32Z",
+            "dense_rank": 2,
+            "bm25_rank": null,
+            "rrf_score": 0.01612903,
+            "cited": false,
+            "url": "https://arxiv.org/abs/2503.01851v1"
+          }
+        ],
+        "attempts": 1,
+        "validation_history": [
+          {
+            "attempt": 1,
+            "status": "insufficient_context",
+            "invalid_citations": []
+          }
+        ],
+        "timing": {
+          "retrieval_ms": 84.96,
+          "generation_ms": 574.35,
+          "total_ms": 659.43
+        }
+      },
+      "analysis": {
+        "target_retrieved": null,
+        "target_cited": null,
+        "citation_count": 0,
+        "cited_article_count": 0,
+        "citations_valid": null,
+        "behavior_passed": true,
+        "word_count": 6,
+        "within_word_limit": true
+      }
+    }
+  ]
+}
