@@ -1,0 +1,88 @@
+{
+  "query": "How do the Open Floor Protocol and Total Hallucination Score coordinate multi-agent hallucination mitigation?",
+  "model": "gemini-3.1-flash-lite",
+  "retrieval_method": "Hybrid RRF",
+  "status": "validated",
+  "answer": "The Open Floor Protocol (OFP) serves as the communication medium for inter-agent context, utilizing structured JSON messages to facilitate collaboration between specialized AI agents [1]. This protocol allows each reviewer in a multi-level pipeline to pass its assessment of hallucination likelihood, along with the underlying reasons for that assessment, to subsequent stages [1]. \n\nThe Total Hallucination Score (THS) functions as an aggregated metric used to evaluate these agentic systems [1]. It is derived from four specific Key Performance Indicators: Factual Claim Density, Factual Grounding References, Fictional Disclaimer Frequency, and the Explicit Contextualization Score [1]. A dedicated fourth-level evaluator agent utilizes this aggregated THS to assess the effectiveness of the multi-agent pipeline in mitigating hallucinations across prompts [1].",
+  "citations": [
+    1
+  ],
+  "cited_chunk_ids": [
+    "2501.13946v2::chunk_000"
+  ],
+  "retrieved_sources": [
+    {
+      "number": 1,
+      "chunk_id": "2501.13946v2::chunk_000",
+      "arxiv_id": "2501.13946v2",
+      "title": "Hallucination Mitigation using Agentic AI Natural Language-Based Frameworks",
+      "published": "2025-01-19T11:19:25Z",
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "rrf_score": 0.03278689,
+      "cited": true,
+      "url": "https://arxiv.org/abs/2501.13946v2"
+    },
+    {
+      "number": 2,
+      "chunk_id": "2501.02031v1::chunk_001",
+      "arxiv_id": "2501.02031v1",
+      "title": "CarbonChat: Large Language Model-Based Corporate Carbon Emission Analysis and Climate Knowledge Q&A System",
+      "published": "2025-01-03T08:45:38Z",
+      "dense_rank": 4,
+      "bm25_rank": 3,
+      "rrf_score": 0.03149802,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2501.02031v1"
+    },
+    {
+      "number": 3,
+      "chunk_id": "2502.01812v2::chunk_000",
+      "arxiv_id": "2502.01812v2",
+      "title": "SelfCheck-Eval: A Multi-Module Framework for Zero-Resource Hallucination Detection in Large Language Models",
+      "published": "2025-02-03T20:42:32Z",
+      "dense_rank": 5,
+      "bm25_rank": 4,
+      "rrf_score": 0.03100962,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2502.01812v2"
+    },
+    {
+      "number": 4,
+      "chunk_id": "2502.13490v1::chunk_000",
+      "arxiv_id": "2502.13490v1",
+      "title": "What are Models Thinking about? Understanding Large Language Model Hallucinations \"Psychology\" through Model Inner State Analysis",
+      "published": "2025-02-19T07:23:18Z",
+      "dense_rank": 8,
+      "bm25_rank": 7,
+      "rrf_score": 0.02963126,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2502.13490v1"
+    },
+    {
+      "number": 5,
+      "chunk_id": "2501.02518v3::chunk_000",
+      "arxiv_id": "2501.02518v3",
+      "title": "CHAIR -- Classifier of Hallucination as Improver",
+      "published": "2025-01-05T12:15:02Z",
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.01612903,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2501.02518v3"
+    }
+  ],
+  "attempts": 1,
+  "validation_history": [
+    {
+      "attempt": 1,
+      "status": "validated",
+      "invalid_citations": []
+    }
+  ],
+  "timing": {
+    "retrieval_ms": 701.73,
+    "generation_ms": 1198.2,
+    "total_ms": 1905.07
+  }
+}
