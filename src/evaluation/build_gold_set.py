@@ -14,7 +14,6 @@ CHUNKS_PATH = PROJECT_ROOT / "data" / "chunks.jsonl"
 REFUSAL_MESSAGE = "Insufficient information in the provided sources."
 
 
-# Reference answers for the original evaluation dataset.
 REFERENCE_ANSWERS = {
     "eval_001": (
         "In non-adversarial Subtask A, the weighted ensemble scored "
@@ -187,7 +186,6 @@ REFERENCE_ANSWERS = {
 }
 
 
-# Complex queries requiring evidence from multiple chunks.
 COMPLEX_QUERIES = [
     {
         "query_id": "eval_026",
@@ -288,7 +286,6 @@ COMPLEX_QUERIES = [
 ]
 
 
-# Out-of-domain queries requiring a refusal.
 NEGATIVE_QUERIES = [
     {
         "query_id": "eval_032",
