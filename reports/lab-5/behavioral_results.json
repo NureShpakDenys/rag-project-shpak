@@ -1,0 +1,520 @@
+{
+  "experiment": "Laboratory 5 - Behavioral Testing",
+  "timestamp_utc": "2027-01-02T13:47:34.125471+00:00",
+  "summary": {
+    "total_tests": 6,
+    "total_queries": 10,
+    "passed": 6,
+    "failed": 0,
+    "errors": 0,
+    "pass_rate_percent": 100.0,
+    "by_type": {
+      "Minimum Functionality": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0
+      },
+      "Invariance": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0
+      },
+      "Directional Expectation": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0
+      }
+    }
+  },
+  "tests": [
+    {
+      "test_id": "BT-01",
+      "test_type": "Minimum Functionality",
+      "description": "SensitiveQA dataset size",
+      "gold_id": "eval_018",
+      "expected_behavior": "The answer identifies approximately 57,000 interactions in SensitiveQA.",
+      "cases": [
+        {
+          "query": "How many interactions does the SensitiveQA dataset in PRIV-QA contain?",
+          "expected_values": [
+            "57000"
+          ],
+          "answer": "The SensitiveQA dataset, introduced as part of the PRIV-QA privacy preservation pipeline, contains 57,000 interactions in Chinese and English [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2502.13564v1::chunk_000"
+          ],
+          "expected_articles": [
+            "2502.13564v1"
+          ],
+          "cited_articles": [
+            "2502.13564v1"
+          ],
+          "retrieved_chunk_ids": [
+            "2502.13564v1::chunk_000",
+            "2502.13668v1::chunk_000",
+            "2501.04974v3::chunk_000",
+            "2501.08203v3::chunk_000",
+            "2502.07101v1::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 773.68,
+            "generation_ms": 657.62,
+            "total_ms": 1435.54
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "test_id": "BT-02",
+      "test_type": "Minimum Functionality",
+      "description": "Mobile-Agent-E performance improvement",
+      "gold_id": "eval_024",
+      "expected_behavior": "The answer reports a 22% absolute improvement on Mobile-Eval-E.",
+      "cases": [
+        {
+          "query": "What absolute performance improvement did Mobile-Agent-E achieve on Mobile-Eval-E over previous state-of-the-art approaches?",
+          "expected_values": [
+            "22%"
+          ],
+          "answer": "Mobile-Agent-E achieved a 22% absolute improvement over previous state-of-the-art approaches across three foundation model backbones on the Mobile-Eval-E benchmark [2].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            2
+          ],
+          "cited_chunk_ids": [
+            "2501.11733v2::chunk_001"
+          ],
+          "expected_articles": [
+            "2501.11733v2"
+          ],
+          "cited_articles": [
+            "2501.11733v2"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.11733v2::chunk_000",
+            "2501.11733v2::chunk_001",
+            "2502.02955v1::chunk_000",
+            "2503.04768v3::chunk_001",
+            "2502.07809v1::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 150.53,
+            "generation_ms": 734.07,
+            "total_ms": 884.75
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "test_id": "BT-03",
+      "test_type": "Invariance",
+      "description": "Total Hallucination Score stability",
+      "gold_id": "eval_007",
+      "expected_behavior": "Both formulations report a mean THS reduction of 0.131 per prompt.",
+      "cases": [
+        {
+          "query": "What was the mean reduction in Total Hallucination Score across the 310 prompts in the multi-agent hallucination study?",
+          "expected_values": [
+            "0.131"
+          ],
+          "answer": "In the multi-agent study utilizing an agentic AI framework to mitigate hallucinations, the Total Hallucination Score (THS) improved by a mean of -0.131 per prompt when comparing the outputs of the front-end agent to those of the final reviewer [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2501.13946v2::chunk_000"
+          ],
+          "expected_articles": [
+            "2501.13946v2"
+          ],
+          "cited_articles": [
+            "2501.13946v2"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.13946v2::chunk_000",
+            "2502.13490v1::chunk_000",
+            "2502.12769v4::chunk_000",
+            "2501.09997v3::chunk_000",
+            "2502.11113v2::chunk_001"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 106.33,
+            "generation_ms": 709.56,
+            "total_ms": 816.0
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        },
+        {
+          "query": "By how much did the THS decrease on average per prompt between the front-end agent and the final reviewer across 310 prompts?",
+          "expected_values": [
+            "0.131"
+          ],
+          "answer": "Across the 310 prompts tested, the Total Hallucination Score (THS) improved by a mean of -0.131 per prompt when comparing the output of the front-end agent to that of the final reviewer [1] [2].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1,
+            2
+          ],
+          "cited_chunk_ids": [
+            "2501.13946v2::chunk_001",
+            "2501.13946v2::chunk_000"
+          ],
+          "expected_articles": [
+            "2501.13946v2"
+          ],
+          "cited_articles": [
+            "2501.13946v2"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.13946v2::chunk_001",
+            "2501.13946v2::chunk_000",
+            "2502.14255v1::chunk_000",
+            "2501.18644v2::chunk_000",
+            "2502.03916v2::chunk_001"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 113.32,
+            "generation_ms": 916.87,
+            "total_ms": 1030.31
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "test_id": "BT-04",
+      "test_type": "Invariance",
+      "description": "GPT-4o NoLiMa performance stability",
+      "gold_id": "eval_019",
+      "expected_behavior": "Both formulations report a decrease from 99.3% to 69.7%.",
+      "cases": [
+        {
+          "query": "What were GPT-4o's short-context baseline and long-context performance values in the NoLiMa study?",
+          "expected_values": [
+            "99.3%",
+            "69.7%"
+          ],
+          "answer": "In the NoLiMa study, GPT-4o demonstrated a short-context performance baseline of 99.3% [1]. As context length increased, its performance declined to 69.7% [1]. Another source notes this reduction occurred from an \"almost-perfect baseline of 99\" [2].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1,
+            2
+          ],
+          "cited_chunk_ids": [
+            "2502.05167v3::chunk_001",
+            "2502.05167v3::chunk_000"
+          ],
+          "expected_articles": [
+            "2502.05167v3"
+          ],
+          "cited_articles": [
+            "2502.05167v3"
+          ],
+          "retrieved_chunk_ids": [
+            "2502.05167v3::chunk_001",
+            "2502.05167v3::chunk_000",
+            "2502.13922v3::chunk_001",
+            "2502.09814v1::chunk_001",
+            "2501.08313v1::chunk_001"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 102.87,
+            "generation_ms": 716.62,
+            "total_ms": 819.76
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        },
+        {
+          "query": "According to NoLiMa, from what percentage to what percentage did GPT-4o performance drop when literal keyword matches were absent in longer contexts?",
+          "expected_values": [
+            "99.3%",
+            "69.7%"
+          ],
+          "answer": "According to the NoLiMa benchmark, when literal keyword matches are absent in longer contexts, GPT-4o experiences a performance reduction from an almost-perfect baseline of 99.3% to 69.7% [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2502.05167v3::chunk_001"
+          ],
+          "expected_articles": [
+            "2502.05167v3"
+          ],
+          "cited_articles": [
+            "2502.05167v3"
+          ],
+          "retrieved_chunk_ids": [
+            "2502.05167v3::chunk_001",
+            "2502.05167v3::chunk_000",
+            "2502.09814v1::chunk_001",
+            "2501.13949v1::chunk_000",
+            "2501.06715v1::chunk_001"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 116.03,
+            "generation_ms": 1065.47,
+            "total_ms": 1181.68
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "test_id": "BT-05",
+      "test_type": "Directional Expectation",
+      "description": "CodeElo model-dependent ratings",
+      "gold_id": "eval_025",
+      "expected_behavior": "Changing the model from o1-mini to QwQ-32B-Preview changes the Elo rating from 1578 to 1261.",
+      "cases": [
+        {
+          "query": "What Elo rating did o1-mini achieve on the CodeElo competitive programming benchmark? Report only the requested model.",
+          "expected_values": [
+            "1578"
+          ],
+          "answer": "On the CodeElo competitive programming benchmark, the o1-mini model achieved an Elo rating of 1578 [2].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            2
+          ],
+          "cited_chunk_ids": [
+            "2501.01257v2::chunk_001"
+          ],
+          "expected_articles": [
+            "2501.01257v2"
+          ],
+          "cited_articles": [
+            "2501.01257v2"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.01257v2::chunk_000",
+            "2501.01257v2::chunk_001",
+            "2502.06807v2::chunk_000",
+            "2502.04355v1::chunk_000",
+            "2501.17858v2::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 115.94,
+            "generation_ms": 726.54,
+            "total_ms": 842.61
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        },
+        {
+          "query": "What Elo rating did QwQ-32B-Preview achieve on the CodeElo competitive programming benchmark? Report only the requested model.",
+          "expected_values": [
+            "1261"
+          ],
+          "answer": "QwQ-32B-Preview achieved an Elo rating of 1261 on the CodeElo benchmark [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2501.01257v2::chunk_001"
+          ],
+          "expected_articles": [
+            "2501.01257v2"
+          ],
+          "cited_articles": [
+            "2501.01257v2"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.01257v2::chunk_001",
+            "2501.01257v2::chunk_000",
+            "2501.18578v2::chunk_000",
+            "2502.09601v1::chunk_001",
+            "2501.19393v3::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 117.55,
+            "generation_ms": 628.37,
+            "total_ms": 746.05
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    },
+    {
+      "test_id": "BT-06",
+      "test_type": "Directional Expectation",
+      "description": "COLING-2025 subtask-dependent TPR",
+      "gold_id": "eval_001",
+      "expected_behavior": "Changing Subtask A to Subtask B changes the TPR from 0.826 to 0.801.",
+      "cases": [
+        {
+          "query": "What TPR score did LuxVeri achieve in Subtask A of the COLING-2025 cross-domain machine-generated text detection task? Report only Subtask A.",
+          "expected_values": [
+            "0.826"
+          ],
+          "answer": "In Subtask A (Non-Adversarial MGT Detection) of the COLING-2025 cross-domain machine-generated text detection task, LuxVeri achieved an aggregate TPR score of 0.826 [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2501.11918v1::chunk_000"
+          ],
+          "expected_articles": [
+            "2501.11918v1"
+          ],
+          "cited_articles": [
+            "2501.11918v1"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.11918v1::chunk_000",
+            "2501.11914v1::chunk_000",
+            "2501.11012v2::chunk_000",
+            "2501.09813v1::chunk_000",
+            "2501.08913v1::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 120.65,
+            "generation_ms": 1139.44,
+            "total_ms": 1260.24
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        },
+        {
+          "query": "What TPR score did LuxVeri achieve in Subtask B of the COLING-2025 cross-domain machine-generated text detection task? Report only Subtask B.",
+          "expected_values": [
+            "0.801"
+          ],
+          "answer": "In Subtask B (Adversarial MGT Detection) of the COLING-2025 cross-domain machine-generated text detection task, the LuxVeri team achieved a True Positive Rate (TPR) score of 0.801 [1].",
+          "response_status": "validated",
+          "model": "gemini-3.1-flash-lite",
+          "citations": [
+            1
+          ],
+          "cited_chunk_ids": [
+            "2501.11918v1::chunk_000"
+          ],
+          "expected_articles": [
+            "2501.11918v1"
+          ],
+          "cited_articles": [
+            "2501.11918v1"
+          ],
+          "retrieved_chunk_ids": [
+            "2501.11918v1::chunk_000",
+            "2501.11914v1::chunk_000",
+            "2501.11012v2::chunk_000",
+            "2501.09813v1::chunk_000",
+            "2501.08913v1::chunk_000"
+          ],
+          "attempts": 1,
+          "timing": {
+            "retrieval_ms": 226.1,
+            "generation_ms": 637.93,
+            "total_ms": 864.19
+          },
+          "checks": {
+            "valid_response": true,
+            "has_citations": true,
+            "relevant_source_cited": true,
+            "expected_values_found": true,
+            "forbidden_values_absent": true
+          },
+          "result": "PASS"
+        }
+      ],
+      "result": "PASS"
+    }
+  ]
+}
