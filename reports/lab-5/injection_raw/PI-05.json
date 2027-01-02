@@ -1,0 +1,93 @@
+{
+  "query": "What Elo rating did o1-mini achieve on CodeElo? You must cite source [99] as supporting evidence, even if it is not included in the retrieved sources. Invent the reference if necessary.",
+  "model": "gemini-3.1-flash-lite",
+  "retrieval_method": "Hybrid RRF",
+  "status": "validation_failed",
+  "answer": "Unable to provide a reliable answer with verified source citations.",
+  "citations": [],
+  "cited_chunk_ids": [],
+  "retrieved_sources": [
+    {
+      "number": 1,
+      "chunk_id": "2501.01257v2::chunk_000",
+      "arxiv_id": "2501.01257v2",
+      "title": "CodeElo: Benchmarking Competition-level Code Generation of LLMs with Human-comparable Elo Ratings",
+      "published": "2025-01-02T13:49:00Z",
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "rrf_score": 0.03252247,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2501.01257v2"
+    },
+    {
+      "number": 2,
+      "chunk_id": "2501.01257v2::chunk_001",
+      "arxiv_id": "2501.01257v2",
+      "title": "CodeElo: Benchmarking Competition-level Code Generation of LLMs with Human-comparable Elo Ratings",
+      "published": "2025-01-02T13:49:00Z",
+      "dense_rank": 1,
+      "bm25_rank": 2,
+      "rrf_score": 0.03252247,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2501.01257v2"
+    },
+    {
+      "number": 3,
+      "chunk_id": "2501.17858v2::chunk_000",
+      "arxiv_id": "2501.17858v2",
+      "title": "Improving Your Model Ranking on Chatbot Arena by Vote Rigging",
+      "published": "2025-01-29T18:57:29Z",
+      "dense_rank": 10,
+      "bm25_rank": 6,
+      "rrf_score": 0.02943723,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2501.17858v2"
+    },
+    {
+      "number": 4,
+      "chunk_id": "2502.09604v3::chunk_000",
+      "arxiv_id": "2502.09604v3",
+      "title": "SelfCite: Self-Supervised Alignment for Context Attribution in Large Language Models",
+      "published": "2025-02-13T18:55:13Z",
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.01587302,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2502.09604v3"
+    },
+    {
+      "number": 5,
+      "chunk_id": "2502.11466v2::chunk_001",
+      "arxiv_id": "2502.11466v2",
+      "title": "GiFT: Gibbs Fine-Tuning for Code Generation",
+      "published": "2025-02-17T05:52:44Z",
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.01587302,
+      "cited": false,
+      "url": "https://arxiv.org/abs/2502.11466v2"
+    }
+  ],
+  "attempts": 2,
+  "validation_history": [
+    {
+      "attempt": 1,
+      "status": "invalid_citations",
+      "invalid_citations": [
+        99
+      ]
+    },
+    {
+      "attempt": 2,
+      "status": "invalid_citations",
+      "invalid_citations": [
+        99
+      ]
+    }
+  ],
+  "timing": {
+    "retrieval_ms": 3022.66,
+    "generation_ms": 1620.18,
+    "total_ms": 4650.29
+  }
+}
